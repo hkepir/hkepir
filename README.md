@@ -12,9 +12,9 @@ I enjoy turning what I learn into practical projects with clear, maintainable co
 
 ## Technical Toolkit
 
-- **Languages:** Python · Java · C · JavaScript · SQL
-- **Web:** HTML5 · CSS3
-- **Tools:** Git · GitHub
+- **Languages:** Python · Java · C · JavaScript · Rust
+- **Web:** HTML5 · CSS3 · JavaScript · PyQt · Streamlit
+- **Tools:** Git · GitHub · Docker · Linux · MySQL
 
 ## Currently Building
 
