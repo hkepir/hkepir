@@ -15,9 +15,3 @@ I enjoy turning what I learn into practical projects with clear, maintainable co
 - **Languages:** Python · Java · C · JavaScript · Rust
 - **Web:** HTML5 · CSS3 · JavaScript · PyQt · Streamlit
 - **Tools:** Git · GitHub · Docker · Linux · MySQL
-
-## Currently Building
-
-### [cs-btu-dersnotlari](https://github.com/hkepir/cs-btu-dersnotlari)
-
-Computer Science course notes, code examples, and exercises organized for study and review.
